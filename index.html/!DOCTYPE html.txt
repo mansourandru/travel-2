@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andru Mansour Travel Service</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+      background-size: cover;
+    }
+    .overlay {
+      background: rgba(0, 0, 0, 0.5);
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+    }
+    .content {
+      position: relative;
+      z-index: 2;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+    .section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+    ul li {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+    .contact-box {
+      text-align: center;
+      padding: 30px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    .contact-box a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 14px 28px;
+      background: #00aaff;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .contact-box a:hover {
+      background: #0088cc;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      background: rgba(0,0,0,0.5);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="content">
+    <header>
+      <h1>Andru Mansour Travel Service</h1>
+      <p>Luxury Trips • Best Deals • Stress-Free Travel Planning</p>
+    </header>
+
+    <div class="section">
+      <div class="card">
+        <h2>Why Choose My Service?</h2>
+        <p>I find the perfect vacations tailored to your budget — from luxury Maldives beach suites to affordable city hotels. I handle flights, hotels, car rentals, and full trip planning so you don’t have to.</p>
+      </div>
+
+      <div class="card">
+        <h2>What I Offer</h2>
+        <ul>
+          <li>✔ Find the best hotel deals (including luxury resorts)</li>
+          <li>✔ Cheapest flights available for your dates</li>
+          <li>✔ Car rental comparisons and deals</li>
+          <li>✔ Full trip itineraries and recommendations</li>
+          <li>✔ Custom vacation planning based on your budget</li>
+        </ul>
+      </div>
+
+      <div class="contact-box">
+        <h2>Contact Me</h2>
+        <p>Ready for your next vacation? Tell me what you’re looking for and I’ll plan everything for you.</p>
+        <a href="mailto:andrumansour.travel@gmail.com">Email Me</a>
+      </div>
+    </div>
+
+    <footer>
+      © 2025 Andru Mansour — Professional Travel Planning
+    </footer>
+  </div>
+</body>
+</html>
